@@ -1,4 +1,4 @@
-.circleci/scripts/install-dependencies.sh# MetaMask Browser Extension
+.circleci/scripts/install-dependencies.sh.circleci/scripts/install-dependencies.sh# MetaMask Browser Extension
 
 You can find the latest version of MetaMask on [our official website](https://metamask.com/). For help using MetaMask, visit our [User Support Site](https://support.metamask.com/).
 
